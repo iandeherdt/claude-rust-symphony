@@ -1,0 +1,40 @@
+[package]
+name = "symphony"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Long-running daemon that orchestrates coding agents against a Linear-backed issue tracker."
+license = "Apache-2.0"
+
+[[bin]]
+name = "symphony"
+path = "src/bin/symphony.rs"
+
+[lib]
+name = "symphony"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1"
+thiserror = "1"
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["io"] }
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "gzip"] }
+liquid = "0.26"
+notify = "6"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+chrono = { version = "0.4", features = ["serde"] }
+shellexpand = "3"
+regex = "1"
+async-trait = "0.1"
+parking_lot = "0.12"
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["full", "test-util"] }

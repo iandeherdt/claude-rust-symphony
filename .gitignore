@@ -1,0 +1,14 @@
+# Rust
+/target
+
+# Python venv (recreate locally with: cd scripts && uv venv .venv && uv pip install --python .venv/bin/python anthropic)
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
