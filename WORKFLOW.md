@@ -13,7 +13,7 @@ agent:
   max_turns: 4
   max_retry_backoff_ms: 60000
 codex:
-  command: "/Users/iandeherdt/projects/symphony/scripts/claude_codex_shim.py"
+  command: "$SYMPHONY_HOME/scripts/.venv/bin/python $SYMPHONY_HOME/scripts/claude_codex_shim.py"
   read_timeout_ms: 5000
   turn_timeout_ms: 1800000
   stall_timeout_ms: 600000

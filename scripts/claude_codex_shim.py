@@ -1,4 +1,4 @@
-#!/Users/iandeherdt/projects/symphony/scripts/.venv/bin/python
+#!/usr/bin/env python3
 """
 Symphony ↔ Anthropic API shim.
 
